@@ -1,13 +1,13 @@
-import { SanityLive } from '@/sanity/live'
-import { revalidateSyncTags } from '@/sanity/revalidateSyncTags'
 import '@/styles/tailwind.css'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: {
-    template: '%s - Radiant',
-    default: 'Radiant - Close every deal',
+    template: '%s - Crawfleet',
+    default: 'Crawfleet - Open-source OpenClaw fleet manager',
   },
+  description:
+    'One OpenClaw instance per employee. Dedicated VMs. Private subdomains. Zero config on their end.',
 }
 
 export default function RootLayout({
@@ -23,16 +23,11 @@ export default function RootLayout({
           href="https://api.fontshare.com/css?f%5B%5D=switzer@400,500,600,700&amp;display=swap"
         />
         <link
-          rel="alternate"
-          type="application/rss+xml"
-          title="The Radiant Blog"
-          href="/blog/feed.xml"
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
         />
       </head>
-      <body className="text-gray-950 antialiased">
-        {children}
-        <SanityLive revalidateSyncTags={revalidateSyncTags} />
-      </body>
+      <body className="text-gray-950 antialiased">{children}</body>
     </html>
   )
 }

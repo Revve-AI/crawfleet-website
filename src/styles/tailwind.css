@@ -1,7 +1,11 @@
 @import 'tailwindcss';
+@import 'highlight.js/styles/github-dark-dimmed.css';
+
+@plugin '@tailwindcss/typography';
 
 @theme {
   --font-sans: Switzer, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
   --radius-4xl: 2rem;
 }
